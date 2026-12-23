@@ -10,7 +10,8 @@
 </head>
 <body><div class="dl">
 <!-- Gumroad's free buttons open this page: Gumroad's own page can't start a download (its frame blocks it).
-     It always takes the newest installer; the fixed link below is only used when GitHub doesn't answer. -->
+     It takes RobLens-Setup.exe from the newest release: the website's own copy (tools/web_copy.sh), so new
+     downloads are counted apart from updates. If a release lacks it, the versioned installer is used. -->
 <header class="nav"><div class="wrap">
   <a class="brand" href="./#top"><img src="img/icon.webp" alt="">RobLens</a>
   <nav><a href="./#run">What it does</a><a href="./#menu">The menu</a><a href="./#free">Free or pass</a><a class="btn main sm" href="./#passes">Get a pass</a></nav>
@@ -21,7 +22,7 @@
     <p class="eyebrow">The full version, free for 48 hours</p>
     <h1 class="h" id="h">Your download is <span class="k">starting</span></h1>
     <p class="lead">No card, no account. If nothing happens, press the button.</p>
-    <div class="ctas"><a class="btn main" id="dl" href="https://github.com/roblens-app/roblens-releases/releases/download/v1.0.11/RobLens-Setup-1.0.11.exe">Download it again</a></div>
+    <div class="ctas"><a class="btn main" id="dl" href="https://github.com/roblens-app/roblens-releases/releases/latest/download/RobLens-Setup.exe">Download it again</a></div>
     <p class="small">For Windows 10 and 11, about 87 MB.</p>
   </div>
   <div id="phone" hidden>
@@ -39,7 +40,7 @@
 <section id="steps"><div class="wrap">
   <h2 class="h" style="margin-bottom:32px">Three steps to your first frames</h2>
   <div class="steps">
-    <div class="step"><div class="n">1</div><h3>Run the installer</h3><p>Open <b id="f">RobLens-Setup-1.0.11.exe</b> from your downloads.</p></div>
+    <div class="step"><div class="n">1</div><h3>Run the installer</h3><p>Open <b id="f">RobLens-Setup.exe</b> from your downloads.</p></div>
     <div class="step win"><div class="n">2</div><h3>Get past Windows</h3><p>If it says “Windows protected your PC”, click <b>More info</b>, then <b>Run anyway</b>. You see that because RobLens isn’t code-signed yet.</p></div>
     <div class="step"><div class="n">3</div><h3>Open your bag</h3><p>Start ROB RUN and follow the 1-minute setup. Your 48 hours start when you first use RobLens in the game, not now.</p></div>
   </div>
@@ -55,7 +56,7 @@ if(!/Windows NT/.test(navigator.userAgent)){
 }else{
   const stop=new AbortController();setTimeout(()=>stop.abort(),2500);
   fetch('https://api.github.com/repos/roblens-app/roblens-releases/releases/latest',{signal:stop.signal}).then(r=>r.ok?r.json():0).then(r=>{
-    const x=r&&r.assets&&r.assets.find(x=>/^RobLens-Setup-[\d.]+\.exe$/.test(x.name));if(x){a.href=x.browser_download_url;$('f').textContent=x.name}
+    const L=r&&r.assets||[],x=L.find(x=>x.name==='RobLens-Setup.exe')||L.find(x=>/^RobLens-Setup-[\d.]+\.exe$/.test(x.name));if(x){a.href=x.browser_download_url;$('f').textContent=x.name}
   }).catch(()=>{}).finally(()=>{ if(!sessionStorage.started){sessionStorage.started=1;location.href=a.href} else {$('h').innerHTML='Download <span class="k">RobLens</span>';a.textContent='Download'} });
 }
 </script>
