@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RobLens: loot overlay for ROB RUN</title>
+<meta name="description" content="Open your bag and see what to keep and what to sell. Try the full version free for 48 hours. For Windows.">
+<meta property="og:title" content="RobLens: loot overlay for ROB RUN"><meta property="og:description" content="Open your bag and see what to keep and what to sell. Try the full version free for 48 hours. For Windows."><meta property="og:image" content="https://roblens-app.github.io/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D0D0C"><link rel="icon" href="img/icon.png"><link rel="canonical" href="https://roblens-app.github.io/">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="img/icon.webp" alt="">RobLens</a>
+  <nav><a href="#run">What it does</a><a href="#menu">The menu</a><a href="#free">Free or pass</a><a class="btn main sm" href="#passes">Get a pass</a></nav>
+</div></header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero first"><div class="wrap">
+  <div>
+    <p class="eyebrow">Loot overlay for ROB RUN</p>
+    <h1 class="h">Know what to <span class="k">keep</span>.<br>Sell the rest for <span class="s">max money</span>.</h1>
+    <p class="lead">Open your bag and every item gets a frame in about half a second. Back at base, RobLens knows what’s in your safes and which sets you can pack.</p>
+    <div class="ctas">
+      <a class="btn main" href="https://roblens.gumroad.com/l/pass?wanted=true&amp;variant=Wipe" rel="noopener">Get 7 days · <span>$4.99</span></a>
+      <a class="btn ghost" href="try.html">Try it free for 48 hours</a>
+    </div>
+    <p class="small">The trial is the full version. No card, no account.</p>
+    <div class="chips"><span class="chip">Windows 10 / 11</span><span class="chip">Read-only</span><span class="chip">Updates itself</span></div>
+  </div>
+  <div>
+    <div class="sw" role="group" aria-label="Compare the bag"><button type="button" id="without" aria-pressed="false">Without</button><button type="button" id="with" aria-pressed="true">With RobLens</button></div>
+    <div class="bag" id="bag" role="img" aria-label="A real ROB RUN bag with RobLens frames: 14 items marked SELL with Fence prices, 12 marked KEEP, and ammo marked GEAR.">
+      <img src="img/bag.webp" alt="" width="560" height="693">
+      <div class="box sell" style="left:2.33%;top:8.27%;width:15.89%;height:12.84%"><span>SELL $180</span></div><div class="box sell" style="left:18.22%;top:8.27%;width:31.79%;height:12.84%"><span>SELL $6.7k</span></div><div class="box keep" style="left:50.01%;top:8.27%;width:15.89%;height:12.84%"><span>KEEP</span></div><div class="box keep" style="left:81.8%;top:8.27%;width:15.89%;height:12.84%"><span>KEEP</span></div><div class="box keep" style="left:2.33%;top:21.11%;width:31.79%;height:12.84%"><span>KEEP</span></div><div class="box sell" style="left:34.12%;top:21.11%;width:15.89%;height:25.68%"><span>SELL $370</span></div><div class="box keep" style="left:50.01%;top:21.11%;width:31.79%;height:12.84%"><span>KEEP</span></div><div class="box sell r" style="left:81.8%;top:21.11%;width:15.89%;height:12.84%"><span>SELL $5.7k</span></div><div class="box sell" style="left:2.33%;top:33.95%;width:31.79%;height:12.84%"><span>SELL $4.8k</span></div><div class="box keep" style="left:50.01%;top:33.95%;width:31.79%;height:12.84%"><span>KEEP</span></div><div class="box sell r" style="left:81.8%;top:33.95%;width:15.89%;height:12.84%"><span>SELL $258</span></div><div class="box sell" style="left:2.33%;top:46.79%;width:15.89%;height:12.84%"><span>SELL $3.1k</span></div><div class="box keep" style="left:18.22%;top:46.79%;width:15.89%;height:12.84%"><span>KEEP</span></div><div class="box sell" style="left:50.01%;top:46.79%;width:31.79%;height:12.84%"><span>SELL $410</span></div><div class="box sell r" style="left:81.8%;top:46.79%;width:15.89%;height:12.84%"><span>SELL $2.4k</span></div><div class="box keep" style="left:2.33%;top:59.63%;width:15.89%;height:12.84%"><span>KEEP</span></div><div class="box sell" style="left:18.22%;top:59.63%;width:15.89%;height:12.84%"><span>SELL $3.1k</span></div><div class="box sell" style="left:34.12%;top:59.63%;width:15.89%;height:12.84%"><span>SELL $342</span></div><div class="box sell" style="left:50.01%;top:59.63%;width:15.89%;height:12.84%"><span>SELL $7.1k</span></div><div class="box sell r" style="left:81.8%;top:59.63%;width:15.89%;height:12.84%"><span>SELL $3.5k</span></div><div class="box keep" style="left:2.33%;top:72.47%;width:15.89%;height:12.84%"><span>KEEP</span></div><div class="box sell" style="left:18.22%;top:72.47%;width:15.89%;height:12.84%"><span>SELL $6.2k</span></div><div class="box keep" style="left:34.12%;top:72.47%;width:15.89%;height:12.84%"><span>KEEP</span></div><div class="box keep" style="left:50.01%;top:72.47%;width:31.79%;height:12.84%"><span>KEEP</span></div><div class="box keep" style="left:2.33%;top:85.32%;width:31.79%;height:12.84%"><span>KEEP</span></div><div class="box keep" style="left:65.91%;top:85.32%;width:15.89%;height:12.84%"><span>KEEP</span></div><div class="box gear" style="left:81.8%;top:85.32%;width:15.89%;height:12.84%"><span>GEAR</span></div>
+    </div>
+    <div class="bagcap"><span>A real bag from a real run</span><span><b class="s">14</b> sell · <b class="k">12</b> keep · <b class="g">1</b> gear</span></div>
+  </div>
+</div></section>
+
+<!-- VIDEO -->
+<section class="vid"><div class="wrap reveal">
+  <div class="two">
+    <div><span class="when">Watch it work</span><h2 class="h">$553K in one safe</h2></div>
+    <div><p class="lead">What would you keep? Two minutes from opening the safe to getting paid.</p></div>
+  </div>
+  <a class="shot play" id="play" data-yt="gRoRE2UOd-Y" href="https://www.youtube.com/watch?v=gRoRE2UOd-Y" aria-label="Play the RobLens video"><img loading="lazy" src="img/video.webp" alt="A safe worth 553 thousand dollars with every item framed KEEP or SELL." width="1280" height="720"><i aria-hidden="true"></i></a>
+</div></section>
+
+<!-- WHAT SELLS IT -->
+
+<section class="run" id="run"><div class="wrap">
+  <div class="big reveal">
+    <div class="two">
+      <div><span class="when">In the city</span><h2 class="h">Grab the right loot</h2></div>
+      <div><p class="lead">Open a trunk, a stash or your bag and every item is marked. When the bag’s full, you can see what to drop.</p></div>
+    </div>
+    <div class="shot"><img loading="lazy" src="img/loot.webp" alt="A car trunk and a full bag side by side, every item framed KEEP, SELL with a price, or GEAR." width="1100" height="663"></div>
+    <ul class="legend">
+      <li><b class="k">Keep</b> One of your collections needs it</li>
+      <li><b class="s">Sell $5.4K</b> Nothing needs it, and that’s the Fence price</li>
+      <li><b class="g">Gear</b> Ammo, armour, meds and weapons</li>
+    </ul>
+  </div>
+
+  <div class="moment split rev reveal">
+    <div><div class="shot"><img loading="lazy" src="img/sets.webp" alt="Stock page: nine sets ready to pack, worth 2.75 million dollars, with the items for each." width="900" height="568"></div><p class="cap">Example safes</p></div>
+    <div>
+      <span class="when">Back at base</span>
+      <h2 class="h">See which sets are <span class="k">ready</span></h2>
+      <p class="lead">Scroll through your safes once with RobLens open. It counts what’s inside and shows every set you can pack and what it pays. A crate is worth <b class="gold">$50K, $150K or $500K</b>.</p>
+    </div>
+  </div>
+
+  <div class="moment reveal">
+    <div class="two">
+      <div><span class="when">At the Collection Table</span><h2 class="h">Pack it without digging</h2></div>
+      <div><p class="lead">You don’t have to remember which safe a piece is in.</p></div>
+    </div>
+    <div class="duo">
+      <figure><div class="shot"><img loading="lazy" src="img/table.webp" alt="Next to the Collection Table a card says: you can pack 2, worth 300 thousand dollars, with the safe the pieces are in." width="760" height="633"></div>
+        <figcaption><b>Open the set.</b> The card says how many you can pack, or which piece is missing.</figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="img/safe.webp" alt="The gold safe is open and the headphones for set S3 are framed TAKE." width="760" height="633"></div>
+        <figcaption><b>Open the safe.</b> The pieces for that set are framed TAKE.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="moment duo cards reveal">
+    <div class="fcard"><div class="pic"><img loading="lazy" src="img/price.webp" alt="A close-up of a bag: a comic at 6 thousand dollars, a watch at 5.7 thousand, wine at 5.4 thousand." width="620" height="317"></div>
+      <h3>Know the price before the Fence</h3><p>A comic for $6K, a watch for $352. You’ll know which one is worth the slot while you’re still in the building.</p></div>
+    <div class="fcard"><div class="pic tall"><img loading="lazy" src="img/key.webp" alt="The card for a key: Equipment Store West on a map, the door, and what is in the room." width="480" height="718"></div>
+      <h3>Found a key? See its door</h3><p>Rest your mouse on a key for the building, the door, what’s inside and how many drills to bring.</p></div>
+  </div>
+</div></section>
+
+<!-- THE MENU -->
+<section class="menu" id="menu"><div class="wrap">
+  <div class="head reveal">
+    <div><h2 class="h">Plan the next one with F8</h2>
+    <p class="lead" style="margin:0">The menu opens beside your bag, in the game. Pick a page to see it.</p></div>
+    <div class="f8" aria-hidden="true">F8</div>
+  </div>
+  <div class="x reveal">
+    <div class="tabs"><button type="button" class="tab" aria-pressed="true">City</button><button type="button" class="tab" aria-pressed="false">Loot</button><button type="button" class="tab" aria-pressed="false">Raid</button><button type="button" class="tab" aria-pressed="false">Timers</button><button type="button" class="tab" aria-pressed="false">Guide</button></div>
+    <div class="pane on"><div class="shot"><img loading="lazy" src="img/m_city.webp" alt="City page: a map of downtown and what is inside the Gas Station." width="880" height="659"></div><div><h3>Know every building</h3><p>Pick a building to see the set items it can drop, what each key opens, and how many drills and cameras to plan for. The big jobs have their own steps.</p></div></div>
+    <div class="pane"><div class="shot"><img loading="lazy" src="img/m_loot.webp" alt="Loot page: switches for the four collections and what each frame means." width="880" height="659"></div><div><h3>Choose what you’re chasing</h3><p>Only want the $500K crates? Switch the other collections off and the frames change straight away.</p></div></div>
+    <div class="pane"><div class="shot"><img loading="lazy" src="img/m_raid.webp" alt="Raid page: a plot with 220 defence, which takes 46 gold decoders." width="880" height="659"></div><div><h3>Bring enough decoders</h3><p>Tap the house, fence and buildings on the plot. You get the defence, the number of decoders and roughly how long it takes.</p></div></div>
+    <div class="pane"><div class="shot"><img loading="lazy" src="img/m_timers.webp" alt="Timers page: a Grow Room that is ready and a crate with 13 minutes left." width="880" height="659"></div><div><h3>Don’t leave a grow sitting</h3><p>Set a timer when you start a production. When it’s done, READY shows in the corner while you play.</p></div></div>
+    <div class="pane"><div class="shot"><img loading="lazy" src="img/m_guide.webp" alt="Guide page: the list of buys with the mesh fence as the next one." width="880" height="659"></div><div><h3>Know what to buy next</h3><p>All 18 buys from a fresh wipe to a maxed base, in order, with costs and running totals. Tick them off as you go.</p></div></div>
+  </div>
+  <p class="cap">Real screens from the app, with example safes and timers.</p>
+</div></section>
+
+<!-- FREE OR PASS -->
+<section id="free"><div class="wrap">
+  <div class="reveal">
+    <h2 class="h">Two days free. Then you choose.</h2>
+    <p class="lead">You get the full version for 48 hours, starting the first time RobLens frames your bag. After that you need a pass to keep it. Without one, the small free version stays.</p>
+  </div>
+  <table class="cmp reveal">
+    <thead><tr><th scope="col"><span style="position:absolute;clip-path:inset(50%)">Feature</span></th><th scope="col">Free</th><th scope="col">Trial or pass</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Frames in your bag</th><td>First 2 rows</td><td>Every row</td></tr>
+      <tr><th scope="row">Choose your collections</th><td class="no">No</td><td class="yes">Yes</td></tr>
+      <tr><th scope="row">Safes and sets</th><td class="no">No</td><td class="yes">Yes</td></tr>
+      <tr><th scope="row">Key cards and city pages</th><td class="no">No</td><td class="yes">Yes</td></tr>
+      <tr><th scope="row">Timers, raid planner and guide</th><td class="no">No</td><td class="yes">Yes</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<!-- PASSES -->
+<section id="passes"><div class="wrap">
+  <div class="reveal" style="text-align:center">
+    <h2 class="h">Pick your pass</h2>
+    <p class="lead" style="margin:0 auto">Both unlock everything. The clock starts when you enter your key.</p>
+  </div>
+  <div class="plans reveal">
+    <div class="plan best">
+      <span class="tag">One whole wipe</span>
+      <div class="name">Wipe</div>
+      <div class="price">$4.99</div>
+      <div class="len">7 days</div><div class="per">About 71¢ a day</div>
+      <ul><li>The full version</li><li>All updates while it runs</li></ul>
+      <a class="btn main" href="https://roblens.gumroad.com/l/pass?wanted=true&amp;variant=Wipe" rel="noopener">Get the Wipe pass</a>
+    </div>
+    <div class="plan">
+      <div class="name">Month</div>
+      <div class="price">$12.99</div>
+      <div class="len">30 days</div><div class="per">About 43¢ a day, the best value</div>
+      <ul><li>The full version</li><li>All updates while it runs</li></ul>
+      <a class="btn ghost" href="https://roblens.gumroad.com/l/pass?wanted=true&amp;variant=Month" rel="noopener">Get the Month pass</a>
+    </div>
+  </div>
+  <div class="facts"><span>No subscription, nothing renews</span><span>Key by email in seconds</span><span>One key per PC</span><span>Buy more time any time: it adds on</span></div>
+</div></section>
+
+<!-- HOW IT WORKS -->
+<section><div class="wrap">
+  <div class="reveal">
+    <h2 class="h">How to start</h2>
+  </div>
+  <div class="steps reveal">
+    <div class="step"><div class="n">1</div><h3>Install</h3><p><a href="try.html">Download RobLens</a> and run the installer. Updates install by themselves after that.</p></div>
+    <div class="step"><div class="n">2</div><h3>Open your bag</h3><p>Start ROB RUN and follow the 1-minute setup. Your 48 hours start when the first frames appear.</p></div>
+    <div class="step"><div class="n">3</div><h3>Unlock</h3><p>Like it? Buy a pass and your key arrives by email. Press F8, click <b>Buy or enter a key</b> at the bottom left and paste it.</p></div>
+  </div>
+  <div class="warnbox reveal"><b>Windows says "Windows protected your PC"?</b> Click <b>More info</b>, then <b>Run anyway</b>. You only see that because RobLens isn't code-signed yet.</div>
+</div></section>
+
+<!-- READ-ONLY -->
+<section><div class="wrap">
+  <div class="safe reveal">
+    <div class="dot" aria-hidden="true"></div>
+    <div>
+      <p class="eyebrow" style="margin-bottom:8px">Read-only</p>
+      <h2 class="h" style="font-size:clamp(34px,4.4vw,52px)">It only looks. Like a stream does.</h2>
+      <p style="margin:14px 0 0">RobLens reads what's on your screen and draws frames on top. Screenshots never leave your PC. It isn't approved by Kefir, though, and their terms forbid software they haven't approved, so use it at your own risk.</p>
+      <div class="nevers"><span>Never clicks</span><span>Never moves items</span><span>Never reads game memory</span><span>Never touches game files</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section><div class="wrap">
+  <div class="reveal"><h2 class="h">Good to know</h2></div>
+  <div class="faq reveal">
+    <details><summary>When does my pass start?</summary><p>When you enter your key in RobLens.</p></details>
+    <details><summary>What happens when it runs out?</summary><p>RobLens goes back to the free version, which frames the first 2 rows. Nothing renews, so you’re not charged again.</p></details>
+    <details><summary>I already have a pass. Can I add more time?</summary><p>Yes. A new pass adds on after the one you have ends, so you never lose time.</p></details>
+    <details><summary>Can I use one key on two PCs?</summary><p>No, one key works on one PC.</p></details>
+    <details><summary>What screen sizes work?</summary><p>RobLens is tested at 1920×1080 and 2560×1440. The setup finds your bag by itself.</p></details>
+    <details><summary>Can I try it before I pay?</summary><p>Yes. You get the full version for 48 hours, without a card or an account. Passes are final once bought, except where the law requires otherwise.</p></details>
+  </div>
+</div></section>
+
+<!-- FINAL CTA -->
+<section class="final"><div class="wrap reveal">
+  <h2 class="h">Try it on <span class="gold">your next run</span></h2>
+  <div class="ctas">
+    <a class="btn main" href="try.html">Try it free for 48 hours</a>
+    <a class="btn ghost" href="https://roblens.gumroad.com/l/pass?wanted=true&amp;variant=Wipe" rel="noopener">Get 7 days · <span>$4.99</span></a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>Terms.</b> Use at your own risk. RobLens is a fan-made tool. It is not affiliated with or approved by Kefir, the makers of ROB RUN, and Kefir's terms forbid software they haven't approved, so your account could be banned. RobLens is not responsible for anything that happens to your game account. There's a free version and a 48-hour full trial, so you can check it works on your own bag before buying. Passes are final once bought (no change-of-mind refunds), except where the law requires otherwise. If RobLens is shut down, or a game update breaks it for more than a day, contact us for a refund of the unused time.</p>
+  <p>© RobLens. Sold through Gumroad. <a href="https://roblens.gumroad.com/l/pass">Open the shop</a> · <a href="https://www.youtube.com/@roblensapp">YouTube</a> · <a href="https://github.com/roblens-app/roblens-releases/issues">Get help</a></p>
+</div></footer>
+
+<div class="mbar"><a class="btn ghost" href="try.html">48 h free</a><a class="btn main" href="https://roblens.gumroad.com/l/pass?wanted=true&amp;variant=Wipe" rel="noopener">Wipe · <span>$4.99</span></a></div>
+<script src="site.js"></script>
+</body>
+</html>
