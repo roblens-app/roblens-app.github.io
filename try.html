@@ -6,7 +6,8 @@
 <meta name="description" content="Your RobLens download for Windows starts here. The full version, free for 48 hours.">
 <meta property="og:title" content="Download RobLens for ROB RUN"><meta property="og:description" content="Your RobLens download for Windows starts here. The full version, free for 48 hours."><meta property="og:image" content="https://roblens-app.github.io/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0D0D0C"><link rel="icon" href="img/icon.png"><meta name="robots" content="noindex">
-<link rel="stylesheet" href="site.css">
+<script>if(!/Windows NT/.test(navigator.userAgent))document.documentElement.classList.add("ph")</script>
+<link rel="stylesheet" href="site.css?v=f1f2127b">
 </head>
 <body><div class="dl">
 <!-- Gumroad's free buttons open this page: Gumroad's own page can't start a download (its frame blocks it).
@@ -14,7 +15,7 @@
      downloads are counted apart from updates. If a release lacks it, the versioned installer is used. -->
 <header class="nav"><div class="wrap">
   <a class="brand" href="./#top"><img src="img/icon.webp" alt="">RobLens</a>
-  <nav><a href="./#run">What it does</a><a href="./#menu">The menu</a><a href="./#free">Free or pass</a><a class="btn main sm" href="./#passes">Get a pass</a></nav>
+  
 </div></header>
 <main id="top">
 <section class="hero first"><div class="wrap">
@@ -29,7 +30,7 @@
     <p class="eyebrow">Free for 48 hours</p>
     <h1 class="h">RobLens runs on <span class="k">Windows PCs</span></h1>
     <p class="lead">Open this page on the PC you play ROB RUN on, and the download starts there.</p>
-    <div class="ctas"><button class="btn main" id="cp" type="button">Copy the link</button><a class="btn ghost" href="./">See what it does</a></div>
+    <div class="ctas"><button class="btn main" id="cp" type="button">Send it to my PC</button><a class="btn ghost" href="./">See what it does</a></div>
     <p class="url">roblens-app.github.io/try.html</p>
   </div>
   <div>
@@ -52,7 +53,7 @@
 const $=i=>document.getElementById(i), a=$('dl');
 if(!/Windows NT/.test(navigator.userAgent)){
   $('pc').hidden=true;$('phone').hidden=false;$('steps').hidden=true;
-  $('cp').onclick=()=>navigator.clipboard.writeText('https://roblens-app.github.io/try.html').then(()=>$('cp').textContent='Link copied',()=>$('cp').textContent='Copy it from below');
+  const url='https://roblens-app.github.io/try.html';$('cp').onclick=()=>navigator.share?navigator.share({title:'RobLens for ROB RUN',text:'Open this on your PC to download RobLens',url}).catch(()=>{}):navigator.clipboard.writeText(url).then(()=>$('cp').textContent='Link copied',()=>$('cp').textContent='Copy it from below');
 }else{
   const stop=new AbortController();setTimeout(()=>stop.abort(),2500);
   fetch('https://api.github.com/repos/roblens-app/roblens-releases/releases/latest',{signal:stop.signal}).then(r=>r.ok?r.json():0).then(r=>{

@@ -238,3 +238,30 @@ footer a{color:var(--body)}
 .dl .url{font-size:15px;color:var(--muted);margin-top:14px;overflow-wrap:anywhere}
 [hidden]{display:none!important}
 @media (max-width:860px){.vid{padding-top:64px}.play i{width:72px;height:72px;margin:-36px}.play i::after{left:28px;top:21px;border-width:15px;border-left-width:23px;border-right:0}.dl .hero{padding:36px 0 52px}.dl footer{padding-bottom:60px}}
+
+/* ---- 30 Dec 2026: the page sells the free trial, not the pass ---- */
+.phb{display:none}.ph .phb{display:block}.ph button.phb{display:inline-flex}.ph .pc{display:none!important}
+.btn svg{width:22px;height:22px;flex:none}
+.hero .btn.main,.final .btn.main,.mid .btn.main{font-size:22px;padding:18px 24px}.hero .btn.ghost{padding:18px 20px}
+.mid{justify-content:center;margin-top:36px}
+.plans.three{grid-template-columns:repeat(3,1fr);max-width:none}.plans.three .price{font-size:46px}.plans.three ul{margin-top:16px}
+.faq{max-width:none;margin-top:88px}.faq h2.h{margin-bottom:22px}
+/* keep or sell */
+.quiz{background:var(--bg2)}.qhead{text-align:center}.qhead .lead{margin:0 auto}
+.qcard{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;max-width:920px;margin:34px auto 0;padding:26px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.qpic{position:relative;height:270px;display:grid;place-items:center}
+.qpic img{max-width:100%;max-height:250px;width:auto;border-radius:6px;outline:5px solid transparent;transition:outline-color .15s}
+.qpic span{position:absolute;left:50%;top:0;transform:translateX(-50%);font:900 italic 26px/1 B,var(--b);text-transform:uppercase;color:#0D0D0C;padding:5px 12px;border-radius:4px;white-space:nowrap}.qpic span:empty{display:none}
+.qpic.keep img{outline-color:var(--keep)}.qpic.keep span{background:var(--keep)}.qpic.sell img{outline-color:var(--sell)}.qpic.sell span{background:var(--sell)}
+.qside{min-height:250px;display:flex;flex-direction:column;align-items:flex-start}
+.qdots{display:flex;gap:7px;margin-bottom:16px}.qdots i{width:26px;height:6px;border-radius:3px;background:var(--line)}.qdots i.now{background:var(--gold)}.qdots i.ok{background:var(--keep)}.qdots i.no{background:var(--sell)}
+.qside h3{margin:0 0 8px;font:900 italic 36px/1 B,var(--b);text-transform:uppercase;color:var(--text)}.qside p{margin:0 0 20px;font-size:18px}.qside p b{color:var(--text)}
+.qbtn{display:flex;gap:12px;width:100%;margin-top:auto}.qbtn button{flex:1;cursor:pointer;border:0;border-radius:10px;padding:17px;font:900 italic 28px/1 B,var(--b);text-transform:uppercase;color:#0D0D0C;transition:transform .15s}.qbtn button:hover{transform:translateY(-2px)}.qbtn .keep{background:var(--keep)}.qbtn .sell{background:var(--sell)}
+.qside>.btn,.qside>.ctas{margin-top:auto}.qcap{text-align:center}
+@media (max-width:860px){
+  .plans.three{grid-template-columns:1fr}
+  .qcard{grid-template-columns:1fr;gap:18px;padding:18px}.qpic{height:190px}.qpic img{max-height:176px}.qside{min-height:232px}.qside h3{font-size:30px}
+  .hero .ctas .btn,.final .ctas .btn,.mid .btn,.qside .btn{width:100%}
+  .mbar{transform:translateY(110%);transition:transform .25s}.mbar.up{transform:none}
+  .faq{margin-top:64px}
+}
