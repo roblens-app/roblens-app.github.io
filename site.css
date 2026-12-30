@@ -193,6 +193,7 @@ footer p{margin:6px 0;max-width:860px}
 .pane p{margin:0 0 12px}
 .js .pane{display:none}.js .pane.on{display:grid}
 .tabs .tab[aria-pressed=true]{color:#120f0b;background:var(--gold);border-color:var(--gold)}
+.plans.one{grid-template-columns:minmax(0,380px);justify-content:center}
 /* free or pass */
 .cmp{width:100%;border-collapse:collapse;margin-top:36px;background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px var(--line2)}
 .cmp th,.cmp td{padding:15px 22px;text-align:left;border-top:1px solid var(--line2);font-weight:400}
@@ -244,7 +245,7 @@ footer a{color:var(--body)}
 .btn svg{width:22px;height:22px;flex:none}
 .hero .btn.main,.final .btn.main,.mid .btn.main{font-size:22px;padding:18px 24px}.hero .btn.ghost{padding:18px 20px}
 .mid{justify-content:center;margin-top:36px}
-.plans.three{grid-template-columns:repeat(3,1fr);max-width:none}.plans.three .price{font-size:46px}.plans.three ul{margin-top:16px}
+.plans.two2{max-width:none;margin-top:36px}.plans.two2 .plan.best{transform:none}.plans.two2 .price{font-size:52px}.plans.two2 ul{margin-top:16px}
 .faq{max-width:none;margin-top:88px}.faq h2.h{margin-bottom:22px}
 /* keep or sell */
 .quiz{background:var(--bg2)}.qhead{text-align:center}.qhead .lead{margin:0 auto}
@@ -259,7 +260,6 @@ footer a{color:var(--body)}
 .qbtn{display:flex;gap:12px;width:100%;margin-top:auto}.qbtn button{flex:1;cursor:pointer;border:0;border-radius:10px;padding:17px;font:900 italic 28px/1 B,var(--b);text-transform:uppercase;color:#0D0D0C;transition:transform .15s}.qbtn button:hover{transform:translateY(-2px)}.qbtn .keep{background:var(--keep)}.qbtn .sell{background:var(--sell)}
 .qside>.btn,.qside>.ctas{margin-top:auto}.qcap{text-align:center}
 @media (max-width:860px){
-  .plans.three{grid-template-columns:1fr}
   .qcard{grid-template-columns:1fr;gap:18px;padding:18px}.qpic{height:190px}.qpic img{max-height:176px}.qside{min-height:232px}.qside h3{font-size:30px}
   .hero .ctas .btn,.final .ctas .btn,.mid .btn,.qside .btn{width:100%}
   .mbar{transform:translateY(110%);transition:transform .25s}.mbar.up{transform:none}
