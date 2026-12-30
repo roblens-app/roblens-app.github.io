@@ -17,9 +17,9 @@
 (function(){
   var d=document,U='https://roblens-app.github.io/';
   function share(b,x){var old=b.innerHTML,say=function(t){b.textContent=t;setTimeout(function(){b.innerHTML=old},2500)};
-    var copy=function(){(navigator.clipboard?navigator.clipboard.writeText((x.text&&x.url!==U+'try.html'?x.text+' ':'')+x.url):Promise.reject()).then(function(){say('Link copied')},function(){say('roblens-app.github.io')})};
+    var copy=function(){(navigator.clipboard?navigator.clipboard.writeText((x.text&&x.url.indexOf('try.html')<0?x.text+' ':'')+x.url):Promise.reject()).then(function(){say('Link copied')},function(){say('roblens-app.github.io')})};
     if(navigator.share&&!/Windows NT/.test(navigator.userAgent))navigator.share(x).catch(function(e){if(e.name!=='AbortError')copy()});else copy()}
-  [].forEach.call(d.querySelectorAll('[data-send]'),function(b){b.onclick=function(){share(b,{title:'RobLens for ROB RUN',text:'Open this on your PC to download RobLens',url:U+'try.html'})}});
+  [].forEach.call(d.querySelectorAll('[data-send]'),function(b){b.onclick=function(){share(b,{title:'RobLens for ROB RUN',text:'Open this on your PC to download RobLens',url:U+'try.html?from=phone'})}});
   var bar=d.getElementById('mbar'),cta=d.getElementById('cta');
   if(bar&&cta&&'IntersectionObserver' in window)new IntersectionObserver(function(e){bar.classList.toggle('up',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(cta);else if(bar)bar.classList.add('up');
   // keep or sell?
@@ -34,7 +34,7 @@
   $('qb').onclick=function(e){var a=e.target.dataset.a;if(!a)return;var q=Q[n],ok=a===q[3];right+=ok;if(!ok&&q[3]==='keep')lost++;dots[n].className=ok?'ok':'no';pic.className='qpic '+q[3];$('qf').textContent=q[3]==='keep'?'Keep':'Sell '+q[2];
     $('qt').innerHTML='<b>'+(ok?'Right.':q[3]==='keep'?'Keep it.':'Sell it.')+'</b> '+q[4];$('qb').hidden=true;$('qx').hidden=false;$('qx').textContent=n<4?'Next item':'See my score';$('qx').focus({preventScroll:true})};
   $('qx').onclick=function(){if(++n<5){show();return}
-    $('qn').textContent=right+' out of 5';$('qt').textContent=(lost?'You sold '+(lost>1?lost+' set pieces':'a set piece')+' to the Fence. ':right===5?'You know your loot. ':'Your set pieces are safe. ')+'RobLens marks your whole bag like this, so you never have to remember.';$('qx').hidden=true;$('qe').hidden=false};
-  $('qs').onclick=function(){share(this,{title:'Keep it or sell it?',text:'I got '+right+' out of 5 on the ROB RUN keep or sell test. Can you beat it?',url:U+'#quiz'})};
+    $('qn').textContent=right+' out of 5';$('qt').textContent=(lost?'You sold '+(lost>1?lost+' set pieces':'a set piece')+' to the Fence. ':right===5?'You know your loot. ':'Your set pieces are safe. ')+'RobLens marks your whole bag like this, so you never have to remember.';$('qx').hidden=true;$('qe').hidden=false;window.hit&&hit('quiz')};
+  $('qs').onclick=function(){share(this,{title:'Keep it or sell it?',text:'I got '+right+' out of 5 on the ROB RUN keep or sell test. Can you beat it?',url:U+'?from=friend#quiz'})};
   show();
 })();

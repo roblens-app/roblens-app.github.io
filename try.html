@@ -49,16 +49,18 @@
 </main>
 <footer><div class="wrap"><p>After 48 hours you need a pass to keep the full version: <a href="https://roblens.gumroad.com/l/pass">see the passes</a>.</p><p>RobLens is a fan-made tool. It isn’t made, approved or supported by Kefir, the makers of ROB RUN, and Kefir’s terms forbid software they haven’t approved. Use it at your own risk.</p></div></footer>
 </div>
+<script src="count.js?v=2760e20d"></script>
 <script>
 const $=i=>document.getElementById(i), a=$('dl');
 if(!/Windows NT/.test(navigator.userAgent)){
   $('pc').hidden=true;$('phone').hidden=false;$('steps').hidden=true;
-  const url='https://roblens-app.github.io/try.html';$('cp').onclick=()=>navigator.share?navigator.share({title:'RobLens for ROB RUN',text:'Open this on your PC to download RobLens',url}).catch(()=>{}):navigator.clipboard.writeText(url).then(()=>$('cp').textContent='Link copied',()=>$('cp').textContent='Copy it from below');
+  const url='https://roblens-app.github.io/try.html?from=phone';$('cp').onclick=()=>navigator.share?navigator.share({title:'RobLens for ROB RUN',text:'Open this on your PC to download RobLens',url}).catch(()=>{}):navigator.clipboard.writeText(url).then(()=>$('cp').textContent='Link copied',()=>$('cp').textContent='Copy it from below');
 }else{
+  a.addEventListener('click',()=>hit('dl'));
   const stop=new AbortController();setTimeout(()=>stop.abort(),2500);
   fetch('https://api.github.com/repos/roblens-app/roblens-releases/releases/latest',{signal:stop.signal}).then(r=>r.ok?r.json():0).then(r=>{
     const L=r&&r.assets||[],x=L.find(x=>x.name==='RobLens-Setup.exe')||L.find(x=>/^RobLens-Setup-[\d.]+\.exe$/.test(x.name));if(x){a.href=x.browser_download_url;$('f').textContent=x.name}
-  }).catch(()=>{}).finally(()=>{ if(!sessionStorage.started){sessionStorage.started=1;location.href=a.href} else {$('h').innerHTML='Download <span class="k">RobLens</span>';a.textContent='Download'} });
+  }).catch(()=>{}).finally(()=>{ if(!sessionStorage.started){sessionStorage.started=1;hit('dl');location.href=a.href} else {$('h').innerHTML='Download <span class="k">RobLens</span>';a.textContent='Download'} });
 }
 </script>
 </body>
